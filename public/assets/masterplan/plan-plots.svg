@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#FFFFFF"/>
+  <!-- Title block -->
+  <text x="56" y="52" fill="#2563EB" font-family="Georgia, serif" font-size="22" letter-spacing="6">MASTER PLAN</text>
+  <text x="56" y="74" fill="#64748B" font-family="monospace" font-size="9" letter-spacing="3">DTCP APPROVED LAYOUT · ILLUSTRATIVE · NOT TO SCALE</text>
+  <!-- Compass -->
+  <g transform="translate(732,64)">
+    <circle r="26" stroke="#2563EB" stroke-opacity="0.5" fill="none"/>
+    <path d="M0 -16 L5 6 L0 2 L-5 6 Z" fill="#2563EB"/>
+    <text x="0" y="22" fill="#0F1F3D" font-size="9" text-anchor="middle" font-family="monospace">N</text>
+  </g>
+  <!-- Layout boundary -->
+  <rect x="56" y="96" width="688" height="440" rx="6" stroke="#0F1F3D" stroke-opacity="0.55" stroke-width="1.5"/>
+  <!-- Main 40' road (horizontal) -->
+  <rect x="56" y="296" width="688" height="34" fill="#D9E3EF"/>
+  <line x1="66" y1="313" x2="734" y2="313" stroke="#0F1F3D" stroke-opacity="0.25" stroke-dasharray="14 10"/>
+  <!-- 60' entrance road (vertical, bottom) -->
+  <rect x="382" y="330" width="56" height="206" fill="#D9E3EF"/>
+  <line x1="410" y1="340" x2="410" y2="526" stroke="#0F1F3D" stroke-opacity="0.25" stroke-dasharray="14 10"/>
+  <!-- Entry arch -->
+  <path d="M376 536 L444 536" stroke="#2563EB" stroke-width="5"/>
+  <rect x="376" y="528" width="8" height="14" fill="#2563EB"/>
+  <rect x="436" y="528" width="8" height="14" fill="#2563EB"/>
+  <!-- 30' cross roads (top half) -->
+  <rect x="296" y="96" width="26" height="200" fill="#D9E3EF"/>
+  <rect x="560" y="96" width="26" height="200" fill="#D9E3EF"/>
+  <!-- 30' cross roads (bottom half) -->
+  <rect x="200" y="330" width="26" height="206" fill="#D9E3EF"/>
+  <rect x="580" y="330" width="26" height="206" fill="#D9E3EF"/>
+  <!-- Plot rows: top half -->
+  <g fill="#EDF3FA" stroke="#C3D2E4" stroke-width="1">
+    <rect x="72" y="112" width="56" height="42"/><rect x="136" y="112" width="56" height="42"/>
+    <rect x="200" y="112" width="56" height="42"/><rect x="72" y="162" width="56" height="42"/>
+    <rect x="136" y="162" width="56" height="42"/><rect x="200" y="162" width="56" height="42"/>
+    <rect x="72" y="212" width="56" height="42"/><rect x="136" y="212" width="56" height="42"/>
+    <rect x="200" y="212" width="56" height="42"/><rect x="72" y="262" width="56" height="24"/>
+    <rect x="136" y="262" width="56" height="24"/><rect x="200" y="262" width="56" height="24"/>
+    <rect x="338" y="112" width="56" height="42"/><rect x="402" y="112" width="56" height="42"/>
+    <rect x="466" y="112" width="56" height="42"/><rect x="338" y="162" width="56" height="42"/>
+    <rect x="402" y="162" width="56" height="42"/><rect x="466" y="162" width="56" height="42"/>
+    <rect x="338" y="212" width="56" height="42"/><rect x="402" y="212" width="56" height="42"/>
+    <rect x="466" y="212" width="56" height="42"/><rect x="338" y="262" width="56" height="24"/>
+    <rect x="402" y="262" width="56" height="24"/><rect x="466" y="262" width="56" height="24"/>
+    <rect x="602" y="112" width="56" height="42"/><rect x="666" y="112" width="56" height="42"/>
+    <rect x="602" y="162" width="56" height="42"/><rect x="666" y="162" width="56" height="42"/>
+  </g>
+  <!-- Corner plot highlights (gold) -->
+  <g fill="#2563EB" fill-opacity="0.22" stroke="#2563EB" stroke-width="1.2">
+    <rect x="72" y="112" width="56" height="42"/>
+    <rect x="666" y="162" width="56" height="42"/>
+    <rect x="338" y="262" width="56" height="24"/>
+  </g>
+  <!-- Park (top-right quadrant) -->
+  <rect x="602" y="212" width="120" height="74" rx="4" fill="#E3EFE7" stroke="#B7D2C2"/>
+  <g fill="#76A98B">
+    <circle cx="624" cy="232" r="6"/><circle cx="652" cy="246" r="7"/><circle cx="686" cy="230" r="6"/>
+    <circle cx="706" cy="256" r="6"/><circle cx="636" cy="266" r="5"/><circle cx="670" cy="270" r="5"/>
+  </g>
+  <text x="662" y="306" fill="#64748B" font-size="8" text-anchor="middle" font-family="monospace" letter-spacing="2">PARK</text>
+  <!-- Plot rows: bottom half -->
+  <g fill="#EDF3FA" stroke="#C3D2E4" stroke-width="1">
+    <rect x="72" y="346" width="56" height="42"/><rect x="136" y="346" width="56" height="42"/>
+    <rect x="72" y="396" width="56" height="42"/><rect x="136" y="396" width="56" height="42"/>
+    <rect x="72" y="446" width="56" height="42"/><rect x="136" y="446" width="56" height="42"/>
+    <rect x="72" y="494" width="56" height="26"/><rect x="136" y="494" width="56" height="26"/>
+    <rect x="242" y="346" width="56" height="42"/><rect x="306" y="346" width="56" height="42"/>
+    <rect x="242" y="396" width="56" height="42"/><rect x="306" y="396" width="56" height="42"/>
+    <rect x="242" y="446" width="56" height="42"/><rect x="306" y="446" width="56" height="42"/>
+    <rect x="242" y="494" width="56" height="26"/><rect x="306" y="494" width="56" height="26"/>
+    <rect x="454" y="346" width="56" height="42"/><rect x="518" y="346" width="44" height="42"/>
+    <rect x="454" y="396" width="56" height="42"/><rect x="518" y="396" width="44" height="42"/>
+    <rect x="622" y="346" width="56" height="42"/><rect x="686" y="346" width="36" height="42"/>
+    <rect x="622" y="396" width="56" height="42"/><rect x="686" y="396" width="36" height="42"/>
+  </g>
+  <!-- Green buffer (bottom-right) -->
+  <rect x="454" y="446" width="236" height="74" rx="4" fill="#E3EFE7" stroke="#B7D2C2"/>
+  <g fill="#76A98B">
+    <circle cx="486" cy="470" r="7"/><circle cx="520" cy="492" r="7"/><circle cx="556" cy="468" r="6"/>
+    <circle cx="592" cy="494" r="7"/><circle cx="630" cy="470" r="6"/><circle cx="662" cy="494" r="6"/>
+  </g>
+  <text x="572" y="534" fill="#64748B" font-size="8" text-anchor="middle" font-family="monospace" letter-spacing="2">GREEN BUFFER</text>
+  <!-- Legend -->
+  <g font-family="monospace" font-size="9" fill="#64748B" letter-spacing="2">
+    <rect x="56" y="556" width="12" height="12" fill="#EDF3FA" stroke="#C3D2E4"/>
+    <text x="76" y="566">RESIDENTIAL PLOT</text>
+    <rect x="212" y="556" width="12" height="12" fill="#2563EB" fill-opacity="0.25" stroke="#2563EB"/>
+    <text x="232" y="566">PREMIUM CORNER</text>
+    <rect x="382" y="556" width="12" height="12" fill="#E3EFE7" stroke="#B7D2C2"/>
+    <text x="402" y="566">GREEN SPACE</text>
+    <rect x="518" y="556" width="12" height="12" fill="#D9E3EF"/>
+    <text x="538" y="566">30' / 40' / 60' ROADS</text>
+  </g>
+</svg>

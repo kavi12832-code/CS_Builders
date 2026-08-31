@@ -1,0 +1,171 @@
+@import "tailwindcss";
+
+@theme {
+  /* ---- Brand palette: Enterprise white & corporate blue ---- */
+  --color-ink: #ffffff;        /* pure white surfaces */
+  --color-charcoal: #f5f8fc;   /* page background — cool white */
+  --color-matte: #ffffff;      /* cards */
+  --color-panel: #eaf1f9;      /* raised panels / table headers */
+  --color-line: #dde6f2;       /* hairline borders */
+  --color-gold: #1d4ed8;       /* primary enterprise blue */
+  --color-gold-deep: #1e40af;  /* deep blue */
+  --color-gold-soft: #2563eb;  /* bright blue accents */
+  --color-cream: #0f1f3d;      /* deep navy text */
+  --color-mist: #5b6b84;       /* muted slate text */
+
+  /* ---- Typography ---- */
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-grotesk), var(--font-inter), sans-serif;
+  --font-grotesk: var(--font-grotesk), ui-monospace, monospace;
+
+  /* ---- Animations ---- */
+  --animate-kenburns: kenburns 22s ease-in-out infinite alternate;
+  --animate-marquee: marquee 36s linear infinite;
+  --animate-pulse-ring: pulse-ring 2.4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  --animate-scroll-dot: scroll-dot 2s ease-in-out infinite;
+  --animate-float: float 7s ease-in-out infinite;
+
+  @keyframes kenburns {
+    0% { transform: scale(1) translateY(0); }
+    100% { transform: scale(1.14) translateY(-1.5%); }
+  }
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+  @keyframes pulse-ring {
+    0% { transform: scale(1); opacity: 0.55; }
+    80%, 100% { transform: scale(1.9); opacity: 0; }
+  }
+  @keyframes scroll-dot {
+    0% { transform: translateY(0); opacity: 1; }
+    70% { transform: translateY(14px); opacity: 0; }
+    100% { transform: translateY(0); opacity: 0; }
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-charcoal text-cream font-sans antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background: var(--color-gold);
+    color: #ffffff;
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #edf2f9;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #c3d2e6;
+    border-radius: 8px;
+    border: 2px solid #edf2f9;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--color-gold);
+  }
+
+  img {
+    @apply select-none;
+  }
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-7xl px-5 sm:px-8;
+  }
+
+  /* Kicker / eyebrow label */
+  .kicker {
+    @apply font-grotesk text-[11px] sm:text-xs font-semibold uppercase tracking-[0.35em] text-gold;
+  }
+
+  .gold-text {
+    background: linear-gradient(100deg, #4c8dff 0%, #1d4ed8 50%, #16337f 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .glass {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid #e2eaf4;
+    box-shadow: 0 24px 60px -30px rgba(23, 68, 160, 0.25);
+  }
+
+  .card-dark {
+    @apply rounded-2xl border border-[#dee7f2] bg-matte shadow-[0_10px_30px_-18px_rgba(15,45,90,0.12)];
+  }
+
+  /* Buttons */
+  .btn,
+  .btn-gold,
+  .btn-outline,
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-7 py-3.5 text-sm font-semibold tracking-wide transition-all duration-300;
+  }
+  .btn-gold {
+    @apply text-white;
+    background: linear-gradient(115deg, #4c8dff 0%, #2563eb 45%, #1e40af 100%);
+    box-shadow: 0 10px 30px -10px rgba(37, 99, 235, 0.5);
+  }
+  .btn-gold:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 16px 42px -10px rgba(37, 99, 235, 0.6);
+  }
+  .btn-outline {
+    @apply border border-[#c9d8ea] text-[#2b3d5a] bg-white/60 hover:border-gold/60 hover:text-gold;
+  }
+  .btn-ghost {
+    @apply text-cream/70 hover:text-gold;
+  }
+
+  /* Form fields */
+  .field {
+    @apply w-full rounded-lg border border-[#d7e1ee] bg-white px-4 py-3 text-sm text-cream placeholder:text-[#96a7bf] outline-none transition-all duration-200 focus:border-gold;
+  }
+  .field:focus {
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+  }
+  .field-label {
+    @apply mb-1.5 block font-grotesk text-[11px] font-semibold uppercase tracking-[0.2em] text-mist;
+  }
+  .field-error {
+    @apply mt-1 text-xs text-red-500;
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full border border-[#d8e3f0] bg-white/80 px-3.5 py-1.5 text-xs font-medium text-[#46586f];
+  }
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .dark-map {
+    filter: saturate(0.85) contrast(1.02);
+  }
+  .text-vertical {
+    writing-mode: vertical-rl;
+  }
+}

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#FFFFFF"/>
+  <text x="56" y="52" fill="#2563EB" font-family="Georgia, serif" font-size="22" letter-spacing="6">MASTER PLAN</text>
+  <text x="56" y="74" fill="#64748B" font-family="monospace" font-size="9" letter-spacing="3">GATED VILLA COMMUNITY · ILLUSTRATIVE · NOT TO SCALE</text>
+  <g transform="translate(732,64)">
+    <circle r="26" stroke="#2563EB" stroke-opacity="0.5" fill="none"/>
+    <path d="M0 -16 L5 6 L0 2 L-5 6 Z" fill="#2563EB"/>
+    <text x="0" y="22" fill="#0F1F3D" font-size="9" text-anchor="middle" font-family="monospace">N</text>
+  </g>
+  <!-- Boundary -->
+  <rect x="56" y="96" width="688" height="440" rx="6" stroke="#0F1F3D" stroke-opacity="0.55" stroke-width="1.5"/>
+  <!-- Loop road -->
+  <ellipse cx="400" cy="316" rx="270" ry="172" stroke="#D9E3EF" stroke-width="30" fill="none"/>
+  <ellipse cx="400" cy="316" rx="270" ry="172" stroke="#0F1F3D" stroke-opacity="0.18" stroke-dasharray="14 12" fill="none"/>
+  <!-- Spur road to gate -->
+  <rect x="385" y="488" width="30" height="48" fill="#D9E3EF"/>
+  <path d="M378 536 L422 536" stroke="#2563EB" stroke-width="5"/>
+  <!-- Inner island: clubhouse & pool -->
+  <rect x="318" y="252" width="164" height="110" rx="8" fill="#EDF3FA" stroke="#C3D2E4"/>
+  <rect x="344" y="274" width="70" height="44" rx="4" fill="#DBEAFE" stroke="#93C5FD"/>
+  <text x="379" y="298" fill="#2563EB" font-size="8" text-anchor="middle" font-family="monospace" letter-spacing="2">POOL</text>
+  <text x="400" y="344" fill="#64748B" font-size="8" text-anchor="middle" font-family="monospace" letter-spacing="2">CLUBHOUSE</text>
+  <!-- Inner greens -->
+  <circle cx="300" cy="300" r="10" fill="#E3EFE7" stroke="#B7D2C2"/>
+  <circle cx="500" cy="332" r="12" fill="#E3EFE7" stroke="#B7D2C2"/>
+  <!-- Villa plots: top row (along outer loop) -->
+  <g fill="#EDF3FA" stroke="#C3D2E4" stroke-width="1">
+    <rect x="96" y="130" width="74" height="52" rx="3" transform="rotate(-6 133 156)"/>
+    <rect x="196" y="112" width="74" height="52" rx="3" transform="rotate(-3 233 138)"/>
+    <rect x="296" y="104" width="74" height="52" rx="3"/>
+    <rect x="430" y="104" width="74" height="52" rx="3"/>
+    <rect x="530" y="112" width="74" height="52" rx="3" transform="rotate(3 567 138)"/>
+    <rect x="630" y="130" width="74" height="52" rx="3" transform="rotate(6 667 156)"/>
+  </g>
+  <!-- Villa plots: mid rows left & right -->
+  <g fill="#EDF3FA" stroke="#C3D2E4" stroke-width="1">
+    <rect x="76" y="230" width="64" height="52" rx="3"/>
+    <rect x="76" y="296" width="64" height="52" rx="3"/>
+    <rect x="76" y="362" width="64" height="52" rx="3"/>
+    <rect x="660" y="230" width="64" height="52" rx="3"/>
+    <rect x="660" y="296" width="64" height="52" rx="3"/>
+    <rect x="660" y="362" width="64" height="52" rx="3"/>
+  </g>
+  <!-- Villa plots: bottom row -->
+  <g fill="#EDF3FA" stroke="#C3D2E4" stroke-width="1">
+    <rect x="100" y="452" width="74" height="52" rx="3" transform="rotate(5 137 478)"/>
+    <rect x="200" y="468" width="74" height="52" rx="3" transform="rotate(2 237 494)"/>
+    <rect x="452" y="468" width="74" height="52" rx="3" transform="rotate(-2 489 494)"/>
+    <rect x="552" y="452" width="74" height="52" rx="3" transform="rotate(-5 589 478)"/>
+  </g>
+  <!-- Signature gold villas -->
+  <g fill="#2563EB" fill-opacity="0.22" stroke="#2563EB" stroke-width="1.2">
+    <rect x="296" y="104" width="74" height="52" rx="3"/>
+    <rect x="76" y="296" width="64" height="52" rx="3"/>
+    <rect x="552" y="452" width="74" height="52" rx="3" transform="rotate(-5 589 478)"/>
+  </g>
+  <!-- Linear park strip -->
+  <rect x="180" y="196" width="440" height="20" rx="10" fill="#E3EFE7" stroke="#B7D2C2"/>
+  <g fill="#76A98B">
+    <circle cx="220" cy="206" r="4"/><circle cx="280" cy="206" r="4"/><circle cx="340" cy="206" r="4"/>
+    <circle cx="400" cy="206" r="4"/><circle cx="460" cy="206" r="4"/><circle cx="520" cy="206" r="4"/>
+    <circle cx="580" cy="206" r="4"/>
+  </g>
+  <text x="400" y="188" fill="#64748B" font-size="8" text-anchor="middle" font-family="monospace" letter-spacing="2">LINEAR PARK</text>
+  <!-- Legend -->
+  <g font-family="monospace" font-size="9" fill="#64748B" letter-spacing="2">
+    <rect x="56" y="556" width="12" height="12" fill="#EDF3FA" stroke="#C3D2E4"/>
+    <text x="76" y="566">VILLA PLOT</text>
+    <rect x="190" y="556" width="12" height="12" fill="#2563EB" fill-opacity="0.25" stroke="#2563EB"/>
+    <text x="210" y="566">SIGNATURE VILLA</text>
+    <rect x="356" y="556" width="12" height="12" fill="#E3EFE7" stroke="#B7D2C2"/>
+    <text x="376" y="566">GREEN SPACE</text>
+    <rect x="500" y="556" width="12" height="12" fill="#DBEAFE" stroke="#93C5FD"/>
+    <text x="520" y="566">CLUB & POOL</text>
+    <rect x="636" y="556" width="12" height="12" fill="#D9E3EF"/>
+    <text x="656" y="566">LOOP ROAD</text>
+  </g>
+</svg>
